@@ -1,13 +1,15 @@
 {
-  "version": "1.1",
-  "code": 2,
+  "version": "1.2",
+  "code": 3,
   "notes": [
-    "Thanh tìm kiếm hàng hóa gọn đẹp hơn, tìm không cần gõ dấu",
-    "Sắp xếp sản phẩm theo tên, tồn kho, lãi hoặc mới thêm",
-    "Nhóm hàng hiện số lượng, vuốt ngang để xem",
-    "Tự báo khi có bản cập nhật mới, bấm một nút là tải và cài"
+    "Đổi tên app thành Zelda Thu Chi",
+    "Công nợ: ghi khách nợ, nợ nhà cung cấp, thu trả từng phần, nhắc đến hạn",
+    "Bảo hành theo IMEI: tự lưu khi bán, tìm nhanh theo IMEI, số điện thoại, tên khách",
+    "Hóa đơn bán hàng có logo, gửi qua Zalo chỉ một chạm",
+    "Khóa app bằng vân tay hoặc mã khóa máy",
+    "Tự sao lưu mỗi tuần, gửi bản sao lưu lên Google Drive"
   ],
-  "size": 3719759,
+  "size": 3862439,
   "date": "2026-12-07",
-  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-thu-chi/main/ZELDA-PHONE.apk?v=2"
+  "apk": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-thu-chi/main/Zelda-Thu-Chi.apk?v=3"
 }
